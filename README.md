@@ -74,7 +74,7 @@ The challenge runs in two rounds:
 
 | Date | Milestone |
 |---|---|
-| 15 December 2026 *(TBC)* | Call opens; team registration opens. Registered teams are invited to the FAO GLEAM Dashboard Challenge repository |
+| 18 December 2026 | Call opens; team registration opens. Registered teams are invited to the FAO GLEAM Dashboard Challenge repository |
 | **15 March 2027, 23:59 Rome time** | **Round 1 submission deadline** |
 | 16 March – 7 April 2027 | Screening and jury review |
 | By 9 April 2027 | 5 finalists announced; all teams informed |
